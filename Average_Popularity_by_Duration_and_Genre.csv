@@ -1,0 +1,401 @@
+track_genre,duration_band,total_tracks,avg_popularity,avg_minutes
+acoustic,"Under 2 mins",32,40.75,1.52
+acoustic,"2 to <3 mins",224,40.58,2.61
+acoustic,"3 to <4 mins",439,43.69,3.51
+acoustic,"4 to <5 mins",243,43.21,4.34
+acoustic,"5+ mins",62,38.87,5.65
+afrobeat,"Under 2 mins",29,23.62,1.35
+afrobeat,"2 to <3 mins",144,25.92,2.64
+afrobeat,"3 to <4 mins",388,25.35,3.53
+afrobeat,"4 to <5 mins",241,23.52,4.37
+afrobeat,"5+ mins",197,22.66,6.57
+alt-rock,"2 to <3 mins",113,29.30,2.64
+alt-rock,"3 to <4 mins",487,34.27,3.55
+alt-rock,"4 to <5 mins",278,34.62,4.41
+alt-rock,"5+ mins",112,36.27,5.82
+alternative,"Under 2 mins",13,15.38,1.71
+alternative,"2 to <3 mins",219,19.68,2.67
+alternative,"3 to <4 mins",461,26.38,3.53
+alternative,"4 to <5 mins",224,22.67,4.41
+alternative,"5+ mins",82,31.55,5.77
+ambient,"Under 2 mins",110,43.19,1.51
+ambient,"2 to <3 mins",205,42.70,2.53
+ambient,"3 to <4 mins",257,44.84,3.47
+ambient,"4 to <5 mins",214,46.18,4.49
+ambient,"5+ mins",213,43.44,6.63
+anime,"Under 2 mins",135,48.53,1.60
+anime,"2 to <3 mins",177,47.43,2.55
+anime,"3 to <4 mins",335,50.65,3.51
+anime,"4 to <5 mins",267,49.33,4.38
+anime,"5+ mins",85,42.74,5.74
+black-metal,"Under 2 mins",28,21.46,1.54
+black-metal,"2 to <3 mins",88,20.82,2.55
+black-metal,"3 to <4 mins",199,21.47,3.54
+black-metal,"4 to <5 mins",239,23.06,4.50
+black-metal,"5+ mins",443,22.97,7.04
+bluegrass,"Under 2 mins",46,23.41,1.69
+bluegrass,"2 to <3 mins",255,24.86,2.59
+bluegrass,"3 to <4 mins",392,26.55,3.47
+bluegrass,"4 to <5 mins",198,25.33,4.45
+bluegrass,"5+ mins",107,26.07,6.61
+blues,"Under 2 mins",10,40.40,1.79
+blues,"2 to <3 mins",314,18.36,2.64
+blues,"3 to <4 mins",335,37.17,3.46
+blues,"4 to <5 mins",214,35.59,4.44
+blues,"5+ mins",125,39.35,6.00
+brazil,"2 to <3 mins",119,44.92,2.66
+brazil,"3 to <4 mins",302,43.07,3.51
+brazil,"4 to <5 mins",290,44.54,4.47
+brazil,"5+ mins",278,46.58,6.72
+breakbeat,"2 to <3 mins",43,18.56,2.63
+breakbeat,"3 to <4 mins",233,21.65,3.55
+breakbeat,"4 to <5 mins",311,19.89,4.47
+breakbeat,"5+ mins",406,19.70,7.25
+british,"Under 2 mins",82,40.95,1.49
+british,"2 to <3 mins",268,43.18,2.57
+british,"3 to <4 mins",325,43.84,3.53
+british,"4 to <5 mins",199,47.20,4.40
+british,"5+ mins",126,41.53,6.81
+cantopop,"Under 2 mins",24,31.33,1.65
+cantopop,"2 to <3 mins",156,31.08,2.51
+cantopop,"3 to <4 mins",362,34.38,3.60
+cantopop,"4 to <5 mins",391,36.20,4.39
+cantopop,"5+ mins",66,38.17,5.53
+chicago-house,"2 to <3 mins",28,12.68,2.64
+chicago-house,"3 to <4 mins",111,13.02,3.52
+chicago-house,"4 to <5 mins",185,12.55,4.51
+chicago-house,"5+ mins",670,12.17,7.16
+children,"Under 2 mins",402,37.49,1.37
+children,"2 to <3 mins",360,35.97,2.50
+children,"3 to <4 mins",194,29.96,3.40
+children,"4 to <5 mins",32,31.31,4.57
+children,"5+ mins",10,21.40,5.64
+chill,"Under 2 mins",134,55.80,1.65
+chill,"2 to <3 mins",490,53.79,2.54
+chill,"3 to <4 mins",302,53.04,3.37
+chill,"4 to <5 mins",62,51.32,4.36
+chill,"5+ mins",11,56.27,5.88
+classical,"Under 2 mins",319,10.61,1.25
+classical,"2 to <3 mins",126,11.55,2.54
+classical,"3 to <4 mins",132,15.83,3.50
+classical,"4 to <5 mins",108,17.03,4.48
+classical,"5+ mins",248,15.50,8.20
+club,"Under 2 mins",87,30.10,1.63
+club,"2 to <3 mins",245,32.19,2.58
+club,"3 to <4 mins",404,35.33,3.49
+club,"4 to <5 mins",187,33.98,4.37
+club,"5+ mins",72,28.85,5.86
+comedy,"Under 2 mins",177,23.54,1.45
+comedy,"2 to <3 mins",250,25.30,2.51
+comedy,"3 to <4 mins",220,25.22,3.47
+comedy,"4 to <5 mins",149,24.56,4.48
+comedy,"5+ mins",200,24.22,7.14
+country,"2 to <3 mins",274,15.52,2.66
+country,"3 to <4 mins",561,15.83,3.49
+country,"4 to <5 mins",138,22.11,4.35
+country,"5+ mins",24,30.71,5.96
+dance,"Under 2 mins",11,26.82,1.78
+dance,"2 to <3 mins",311,17.10,2.68
+dance,"3 to <4 mins",513,29.03,3.38
+dance,"4 to <5 mins",109,17.82,4.29
+dance,"5+ mins",21,6.48,5.72
+dancehall,"Under 2 mins",17,19.88,1.55
+dancehall,"2 to <3 mins",320,31.50,2.68
+dancehall,"3 to <4 mins",572,34.56,3.42
+dancehall,"4 to <5 mins",77,38.23,4.30
+dancehall,"5+ mins",13,23.85,8.83
+death-metal,"Under 2 mins",46,29.07,1.41
+death-metal,"2 to <3 mins",137,27.47,2.56
+death-metal,"3 to <4 mins",328,31.04,3.54
+death-metal,"4 to <5 mins",286,35.65,4.43
+death-metal,"5+ mins",202,33.01,6.33
+deep-house,"2 to <3 mins",376,49.72,2.67
+deep-house,"3 to <4 mins",404,45.00,3.36
+deep-house,"4 to <5 mins",68,44.99,4.48
+deep-house,"5+ mins",147,31.63,6.65
+detroit-techno,"Under 2 mins",21,12.81,1.35
+detroit-techno,"2 to <3 mins",36,14.08,2.55
+detroit-techno,"3 to <4 mins",117,12.17,3.49
+detroit-techno,"4 to <5 mins",135,11.73,4.51
+detroit-techno,"5+ mins",689,10.71,7.33
+disco,"2 to <3 mins",106,24.79,2.78
+disco,"3 to <4 mins",487,32.37,3.50
+disco,"4 to <5 mins",247,39.36,4.38
+disco,"5+ mins",158,33.52,6.43
+disney,"Under 2 mins",316,25.84,1.36
+disney,"2 to <3 mins",349,28.71,2.49
+disney,"3 to <4 mins",222,28.99,3.43
+disney,"4 to <5 mins",81,26.17,4.40
+disney,"5+ mins",31,24.45,5.94
+drum-and-bass,"2 to <3 mins",36,33.14,2.75
+drum-and-bass,"3 to <4 mins",258,35.15,3.54
+drum-and-bass,"4 to <5 mins",383,25.18,4.49
+drum-and-bass,"5+ mins",311,20.80,6.07
+dub,"Under 2 mins",14,29.14,1.28
+dub,"2 to <3 mins",143,39.83,2.66
+dub,"3 to <4 mins",471,42.14,3.54
+dub,"4 to <5 mins",263,39.38,4.39
+dub,"5+ mins",108,34.34,5.94
+dubstep,"Under 2 mins",13,25.54,1.25
+dubstep,"2 to <3 mins",155,42.33,2.69
+dubstep,"3 to <4 mins",492,43.73,3.51
+dubstep,"4 to <5 mins",253,41.58,4.38
+dubstep,"5+ mins",86,38.90,5.92
+edm,"2 to <3 mins",395,32.99,2.68
+edm,"3 to <4 mins",493,38.04,3.39
+edm,"4 to <5 mins",80,30.56,4.25
+edm,"5+ mins",20,17.70,5.88
+electro,"2 to <3 mins",385,33.18,2.70
+electro,"3 to <4 mins",517,39.53,3.40
+electro,"4 to <5 mins",77,29.84,4.31
+electro,"5+ mins",16,26.50,5.63
+electronic,"Under 2 mins",17,40.65,1.61
+electronic,"2 to <3 mins",229,45.08,2.65
+electronic,"3 to <4 mins",415,45.52,3.48
+electronic,"4 to <5 mins",190,43.87,4.41
+electronic,"5+ mins",149,40.85,6.48
+emo,"Under 2 mins",87,56.40,1.66
+emo,"2 to <3 mins",374,51.55,2.53
+emo,"3 to <4 mins",392,45.03,3.46
+emo,"4 to <5 mins",110,43.23,4.40
+emo,"5+ mins",37,41.49,6.17
+folk,"Under 2 mins",24,45.58,1.62
+folk,"2 to <3 mins",124,38.26,2.67
+folk,"3 to <4 mins",410,37.99,3.52
+folk,"4 to <5 mins",252,36.39,4.46
+folk,"5+ mins",189,39.26,7.73
+forro,"Under 2 mins",37,40.14,1.72
+forro,"2 to <3 mins",408,41.93,2.60
+forro,"3 to <4 mins",431,42.03,3.44
+forro,"4 to <5 mins",104,41.38,4.31
+forro,"5+ mins",18,41.00,6.68
+french,"Under 2 mins",25,35.44,1.44
+french,"2 to <3 mins",323,43.62,2.61
+french,"3 to <4 mins",443,40.74,3.43
+french,"4 to <5 mins",127,39.69,4.39
+french,"5+ mins",81,36.70,6.16
+funk,"Under 2 mins",19,40.21,1.76
+funk,"2 to <3 mins",362,27.04,2.61
+funk,"3 to <4 mins",356,33.20,3.43
+funk,"4 to <5 mins",170,36.34,4.41
+funk,"5+ mins",93,40.55,6.43
+garage,"Under 2 mins",77,32.21,1.59
+garage,"2 to <3 mins",294,41.66,2.59
+garage,"3 to <4 mins",428,41.55,3.45
+garage,"4 to <5 mins",142,44.15,4.40
+garage,"5+ mins",59,36.53,5.84
+german,"Under 2 mins",78,20.82,1.38
+german,"2 to <3 mins",299,28.68,2.57
+german,"3 to <4 mins",351,28.45,3.45
+german,"4 to <5 mins",108,30.06,4.44
+german,"5+ mins",127,21.67,6.72
+gospel,"2 to <3 mins",33,35.55,2.72
+gospel,"3 to <4 mins",144,41.11,3.61
+gospel,"4 to <5 mins",372,41.48,4.51
+gospel,"5+ mins",447,42.41,6.54
+goth,"Under 2 mins",18,24.72,1.45
+goth,"2 to <3 mins",136,26.63,2.60
+goth,"3 to <4 mins",358,29.06,3.53
+goth,"4 to <5 mins",275,29.61,4.49
+goth,"5+ mins",212,29.59,6.32
+grindcore,"Under 2 mins",539,14.25,1.23
+grindcore,"2 to <3 mins",192,14.38,2.49
+grindcore,"3 to <4 mins",160,15.52,3.42
+grindcore,"4 to <5 mins",70,15.79,4.34
+grindcore,"5+ mins",37,15.43,6.28
+groove,"2 to <3 mins",172,44.97,2.69
+groove,"3 to <4 mins",364,38.50,3.46
+groove,"4 to <5 mins",229,37.22,4.46
+groove,"5+ mins",228,31.86,6.31
+grunge,"Under 2 mins",11,44.73,1.74
+grunge,"2 to <3 mins",86,52.20,2.76
+grunge,"3 to <4 mins",525,47.97,3.56
+grunge,"4 to <5 mins",274,51.66,4.41
+grunge,"5+ mins",103,50.62,5.72
+guitar,"Under 2 mins",99,30.26,1.54
+guitar,"2 to <3 mins",320,30.68,2.57
+guitar,"3 to <4 mins",322,29.12,3.42
+guitar,"4 to <5 mins",152,27.37,4.46
+guitar,"5+ mins",106,29.70,7.39
+happy,"Under 2 mins",39,24.10,1.48
+happy,"2 to <3 mins",144,22.72,2.66
+happy,"3 to <4 mins",394,23.61,3.48
+happy,"4 to <5 mins",180,20.16,4.47
+happy,"5+ mins",242,18.81,5.84
+hard-rock,"Under 2 mins",26,27.85,1.76
+hard-rock,"2 to <3 mins",112,37.92,2.66
+hard-rock,"3 to <4 mins",355,38.71,3.50
+hard-rock,"4 to <5 mins",290,44.69,4.42
+hard-rock,"5+ mins",215,51.00,6.09
+hardcore,"Under 2 mins",104,30.38,1.55
+hardcore,"2 to <3 mins",199,35.22,2.58
+hardcore,"3 to <4 mins",391,35.75,3.51
+hardcore,"4 to <5 mins",227,39.01,4.41
+hardcore,"5+ mins",78,39.38,5.65
+hardstyle,"Under 2 mins",12,29.42,1.37
+hardstyle,"2 to <3 mins",235,26.93,2.73
+hardstyle,"3 to <4 mins",449,28.10,3.45
+hardstyle,"4 to <5 mins",172,26.99,4.39
+hardstyle,"5+ mins",130,20.07,6.03
+heavy-metal,"Under 2 mins",11,23.09,1.55
+heavy-metal,"2 to <3 mins",118,24.79,2.64
+heavy-metal,"3 to <4 mins",337,26.62,3.55
+heavy-metal,"4 to <5 mins",333,26.19,4.44
+heavy-metal,"5+ mins",199,26.42,5.96
+hip-hop,"Under 2 mins",34,46.09,1.58
+hip-hop,"2 to <3 mins",283,31.93,2.66
+hip-hop,"3 to <4 mins",455,38.27,3.44
+hip-hop,"4 to <5 mins",161,46.10,4.41
+hip-hop,"5+ mins",58,39.72,5.80
+honky-tonk,"Under 2 mins",58,13.55,1.71
+honky-tonk,"2 to <3 mins",700,16.61,2.55
+honky-tonk,"3 to <4 mins",198,16.88,3.32
+honky-tonk,"4 to <5 mins",23,13.39,4.30
+house,"2 to <3 mins",431,30.96,2.67
+house,"3 to <4 mins",477,36.74,3.37
+house,"4 to <5 mins",67,37.97,4.28
+house,"5+ mins",22,27.95,5.81
+idm,"Under 2 mins",85,14.06,1.26
+idm,"2 to <3 mins",122,14.56,2.57
+idm,"3 to <4 mins",219,16.04,3.51
+idm,"4 to <5 mins",260,16.50,4.46
+idm,"5+ mins",312,15.88,6.73
+indian,"Under 2 mins",31,48.77,1.35
+indian,"2 to <3 mins",136,47.37,2.64
+indian,"3 to <4 mins",351,49.66,3.52
+indian,"4 to <5 mins",311,49.60,4.51
+indian,"5+ mins",170,51.00,6.17
+indie,"Under 2 mins",21,57.71,1.47
+indie,"2 to <3 mins",282,33.21,2.61
+indie,"3 to <4 mins",448,39.78,3.46
+indie,"4 to <5 mins",192,41.83,4.42
+indie,"5+ mins",54,43.67,5.64
+indie-pop,"Under 2 mins",15,62.93,1.38
+indie-pop,"2 to <3 mins",315,38.37,2.59
+indie-pop,"3 to <4 mins",461,39.60,3.47
+indie-pop,"4 to <5 mins",159,44.27,4.41
+indie-pop,"5+ mins",50,46.60,5.77
+industrial,"Under 2 mins",18,28.78,1.63
+industrial,"2 to <3 mins",90,36.30,2.63
+industrial,"3 to <4 mins",383,31.47,3.57
+industrial,"4 to <5 mins",297,29.96,4.48
+industrial,"5+ mins",212,29.74,6.03
+iranian,"Under 2 mins",90,0.64,1.14
+iranian,"2 to <3 mins",57,0.54,2.54
+iranian,"3 to <4 mins",166,1.38,3.54
+iranian,"4 to <5 mins",186,1.92,4.52
+iranian,"5+ mins",489,3.11,7.33
+j-dance,"Under 2 mins",20,28.65,1.48
+j-dance,"2 to <3 mins",378,25.84,2.69
+j-dance,"3 to <4 mins",492,26.90,3.39
+j-dance,"4 to <5 mins",73,28.96,4.36
+j-dance,"5+ mins",30,27.30,5.70
+j-idol,"Under 2 mins",11,22.91,1.62
+j-idol,"2 to <3 mins",18,26.17,2.75
+j-idol,"3 to <4 mins",301,25.83,3.64
+j-idol,"4 to <5 mins",543,24.25,4.44
+j-idol,"5+ mins",126,24.00,5.45
+j-pop,"Under 2 mins",16,26.19,1.59
+j-pop,"2 to <3 mins",82,35.83,2.62
+j-pop,"3 to <4 mins",443,39.60,3.50
+j-pop,"4 to <5 mins",355,44.61,4.40
+j-pop,"5+ mins",102,43.20,5.72
+j-rock,"Under 2 mins",28,31.43,1.63
+j-rock,"2 to <3 mins",77,37.19,2.61
+j-rock,"3 to <4 mins",384,41.64,3.55
+j-rock,"4 to <5 mins",357,41.62,4.43
+j-rock,"5+ mins",154,39.43,5.80
+jazz,"Under 2 mins",106,5.09,1.66
+jazz,"2 to <3 mins",406,8.27,2.54
+jazz,"3 to <4 mins",322,15.55,3.37
+jazz,"4 to <5 mins",95,27.20,4.39
+jazz,"5+ mins",70,29.77,6.57
+k-pop,"Under 2 mins",14,52.86,1.49
+k-pop,"2 to <3 mins",134,53.31,2.76
+k-pop,"3 to <4 mins",420,63.46,3.50
+k-pop,"4 to <5 mins",245,54.20,4.46
+k-pop,"5+ mins",185,48.83,6.65
+kids,"Under 2 mins",287,16.19,1.41
+kids,"2 to <3 mins",354,15.04,2.48
+kids,"3 to <4 mins",279,13.87,3.43
+kids,"4 to <5 mins",49,14.35,4.32
+kids,"5+ mins",22,11.91,6.30
+latin,"2 to <3 mins",179,8.44,2.65
+latin,"3 to <4 mins",566,9.05,3.48
+latin,"4 to <5 mins",211,7.13,4.31
+latin,"5+ mins",32,4.44,5.45
+latino,"Under 2 mins",14,46.43,1.60
+latino,"2 to <3 mins",218,28.50,2.62
+latino,"3 to <4 mins",533,25.61,3.47
+latino,"4 to <5 mins",190,21.53,4.32
+latino,"5+ mins",38,27.39,5.42
+malay,"Under 2 mins",35,29.46,1.42
+malay,"2 to <3 mins",123,30.59,2.64
+malay,"3 to <4 mins",290,30.49,3.54
+malay,"4 to <5 mins",334,31.80,4.48
+malay,"5+ mins",217,28.02,6.20
+mandopop,"2 to <3 mins",36,41.00,2.72
+mandopop,"3 to <4 mins",339,43.09,3.63
+mandopop,"4 to <5 mins",533,46.21,4.44
+mandopop,"5+ mins",91,46.85,5.45
+metal,"Under 2 mins",13,46.38,1.66
+metal,"2 to <3 mins",72,48.56,2.71
+metal,"3 to <4 mins",427,40.19,3.60
+metal,"4 to <5 mins",278,44.43,4.46
+metal,"5+ mins",208,47.99,6.13
+metalcore,"Under 2 mins",14,38.57,1.50
+metalcore,"2 to <3 mins",95,38.99,2.68
+metalcore,"3 to <4 mins",555,44.08,3.54
+metalcore,"4 to <5 mins",274,44.13,4.37
+metalcore,"5+ mins",62,43.15,6.13
+minimal-techno,"2 to <3 mins",46,31.72,2.59
+minimal-techno,"3 to <4 mins",120,37.60,3.58
+minimal-techno,"4 to <5 mins",135,36.40,4.53
+minimal-techno,"5+ mins",695,33.13,7.17
+mpb,"Under 2 mins",14,40.71,1.44
+mpb,"2 to <3 mins",161,40.36,2.67
+mpb,"3 to <4 mins",463,41.02,3.52
+mpb,"4 to <5 mins",265,40.47,4.43
+mpb,"5+ mins",97,41.34,5.83
+new-age,"Under 2 mins",26,27.73,1.49
+new-age,"2 to <3 mins",108,29.95,2.55
+new-age,"3 to <4 mins",252,30.92,3.51
+new-age,"4 to <5 mins",232,30.41,4.45
+new-age,"5+ mins",376,26.82,7.24
+opera,"Under 2 mins",75,25.03,1.46
+opera,"2 to <3 mins",150,25.64,2.59
+opera,"3 to <4 mins",364,24.48,3.51
+opera,"4 to <5 mins",257,24.65,4.40
+opera,"5+ mins",146,23.73,6.51
+pagode,"Under 2 mins",12,45.08,1.74
+pagode,"2 to <3 mins",189,40.87,2.70
+pagode,"3 to <4 mins",501,44.84,3.50
+pagode,"4 to <5 mins",188,45.30,4.38
+pagode,"5+ mins",110,45.93,6.33
+party,"Under 2 mins",14,34.29,1.38
+party,"2 to <3 mins",257,21.45,2.68
+party,"3 to <4 mins",628,20.53,3.42
+party,"4 to <5 mins",87,21.00,4.31
+piano,"Under 2 mins",53,52.28,1.73
+piano,"2 to <3 mins",343,48.83,2.51
+piano,"3 to <4 mins",338,40.57,3.51
+piano,"4 to <5 mins",192,45.72,4.39
+piano,"5+ mins",72,44.10,5.68
+pop,"Under 2 mins",15,65.67,1.63
+pop,"2 to <3 mins",210,40.82,2.73
+pop,"3 to <4 mins",471,46.47,3.46
+pop,"4 to <5 mins",204,54.47,4.39
+pop,"5+ mins",93,53.89,5.72
+pop-film,"Under 2 mins",11,44.09,1.47
+pop-film,"2 to <3 mins",42,59.38,2.61
+pop-film,"3 to <4 mins",225,58.78,3.58
+pop-film,"4 to <5 mins",356,60.48,4.53
+pop-film,"5+ mins",365,58.86,5.79
+power-pop,"Under 2 mins",130,23.30,1.55
+power-pop,"2 to <3 mins",347,24.61,2.53
+power-pop,"3 to <4 mins",344,29.42,3.43
+power-pop,"4 to <5 mins",137,29.16,4.37
+power-pop,"5+ mins",38,29.82,5.92
+progressive-house,"Under 2 mins",16,40.38,0.86
+progressive-house,"2 to <3 mins",346,46.47,2.68
+progressive-house,"3 to <4 mins",471,48.80,3.44
